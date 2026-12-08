@@ -42,6 +42,11 @@ Estudante de Sistemas de Informação (7º período) na Unifoa, em Volta Redonda
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
 
+## 📊 GitHub Stats
+
+![Mighel's GitHub stats](https://github-stats-extended.vercel.app/api?username=M1ghel-Angello&show_icons=true&theme=dark)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=M1ghel-Angello&layout=compact&theme=dark)
+
 ## 📫 Onde me encontrar
 
 - 💼 LinkedIn: [mighel-angello-rodrigues-dos-santos](https://www.linkedin.com/in/mighel-angello-rodrigues-dos-santos-3168b221a)
