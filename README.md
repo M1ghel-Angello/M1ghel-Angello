@@ -1,0 +1,57 @@
+# Olá, eu sou o Mighel Angello 👋
+
+### 🛡️ Aspiring SOC Analyst | Blue Team | Estagiário de TI @Equipacare
+
+Estudante de Sistemas de Informação (7º período) na Unifoa, em Volta Redonda/RJ, construindo minha carreira em **cibersegurança defensiva — Blue Team**, com foco em SOC, detecção e resposta a incidentes.
+
+> Objetivo: minha primeira vaga como **Analista SOC Júnior**, de preferência remota no Brasil — e, no futuro, trabalhar para fora do país.
+
+---
+
+## 🔐 O que estou construindo agora
+
+- 🏠 **Home SOC Lab** — Wazuh, Sysmon, Windows 11 e Kali Linux em VMs VMware, numa rede isolada host-only
+  - Repositório: [home-soc-lab](https://github.com/M1ghel-Angello/home-soc-lab)
+- 🤖 **AI-Based Phishing Detection** — detecção de phishing com machine learning
+  - Repositório: [AI-Based-Phishing-Detection](https://github.com/M1ghel-Angello/AI-Based-Phishing-Detection)
+- 💉 **SQL Injection Detector Tool** — scanner de injeção SQL com app vulnerável para testes locais
+  - Repositório: [SQL-Injection-Detector-Tool](https://github.com/M1ghel-Angello/SQL-Injection-Detector-Tool)
+
+## 💼 Experiência
+
+**Estagiário de TI — Equipacare** · desde fev/2026
+- Suporte e QA em ambiente hospitalar
+- Atendimento a usuários, triagem e documentação de chamados
+
+## 🎓 Certificações
+
+- ✅ Google Cybersecurity Professional Certificate — 2 de 9 micro-certificados
+- ✅ Cisco — Introdução à Cibersegurança
+- 🔄 Próximos passos: IBM SkillsBuild Cybersecurity Fundamentals e Fortinet NSE 1
+- 🎯 Depois: CompTIA Security+ e BTL1
+
+## 🧰 Ferramentas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607D8B?style=flat&logo=vmware&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
+
+## 📫 Onde me encontrar
+
+- 💼 LinkedIn: [mighel-angello-rodrigues-dos-santos](https://www.linkedin.com/in/mighel-angello-rodrigues-dos-santos-3168b221a)
+- 🐙 GitHub: [@M1ghel-Angello](https://github.com/M1ghel-Angello)
+
+---
+
+## 🇬🇧 English
+
+**Aspiring SOC Analyst | Blue Team | IT Intern @Equipacare**
+
+Information Systems student (7th semester) at Unifoa, Volta Redonda, Brazil, building a career in defensive cybersecurity — Blue Team — focused on SOC, detection and incident response.
+
+Currently building a home SOC lab with Wazuh, Sysmon, Windows 11 and Kali Linux, and two security projects in Python: AI-based phishing detection and a SQL injection detector. Goal: my first Junior SOC Analyst role, preferably remote in Brazil — and, in the future, working abroad.
