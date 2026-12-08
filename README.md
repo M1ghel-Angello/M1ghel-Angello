@@ -28,7 +28,6 @@ Estudante de Sistemas de Informação (7º período) na Unifoa, em Volta Redonda
 ## 🎓 Certificações
 
 - ✅ Google Cybersecurity Professional Certificate — 2 de 9 micro-certificados
-- ✅ Cisco — Introdução à Cibersegurança
 - 🔄 Próximos passos: IBM SkillsBuild Cybersecurity Fundamentals e Fortinet NSE 1
 - 🎯 Depois: CompTIA Security+ e BTL1
 
