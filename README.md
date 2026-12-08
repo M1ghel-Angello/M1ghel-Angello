@@ -1,3 +1,5 @@
+![Banner](assets/banner.png)
+
 # Olá, eu sou o Mighel Angello 👋
 
 ### 🛡️ Aspiring SOC Analyst | Blue Team | Estagiário de TI @Equipacare
