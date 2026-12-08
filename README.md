@@ -10,11 +10,11 @@ Estudante de Sistemas de Informação (7º período) na Unifoa, em Volta Redonda
 
 ## 🔐 O que estou construindo agora
 
-- 🏠 **Home SOC Lab** — Wazuh, Sysmon, Windows 11 e Kali Linux em VMs VMware, numa rede isolada host-only
+- 🏠 **Home SOC Lab** — Wazuh, Sysmon, Windows 11 e Kali Linux em VMs VMware, numa rede isolada host-only — *em montagem*
   - Repositório: [home-soc-lab](https://github.com/M1ghel-Angello/home-soc-lab)
-- 🤖 **AI-Based Phishing Detection** — detecção de phishing com machine learning
+- 🤖 **AI-Based Phishing Detection** — detecção de phishing com machine learning — *em andamento, não finalizado*
   - Repositório: [AI-Based-Phishing-Detection](https://github.com/M1ghel-Angello/AI-Based-Phishing-Detection)
-- 💉 **SQL Injection Detector Tool** — scanner de injeção SQL com app vulnerável para testes locais
+- 💉 **SQL Injection Detector Tool** — scanner de injeção SQL com app vulnerável para testes locais — *em andamento, não finalizado*
   - Repositório: [SQL-Injection-Detector-Tool](https://github.com/M1ghel-Angello/SQL-Injection-Detector-Tool)
 
 ## 💼 Experiência
@@ -54,4 +54,4 @@ Estudante de Sistemas de Informação (7º período) na Unifoa, em Volta Redonda
 
 Information Systems student (7th semester) at Unifoa, Volta Redonda, Brazil, building a career in defensive cybersecurity — Blue Team — focused on SOC, detection and incident response.
 
-Currently building a home SOC lab with Wazuh, Sysmon, Windows 11 and Kali Linux, and two security projects in Python: AI-based phishing detection and a SQL injection detector. Goal: my first Junior SOC Analyst role, preferably remote in Brazil — and, in the future, working abroad.
+Currently building a home SOC lab with Wazuh, Sysmon, Windows 11 and Kali Linux, and two security projects in Python — AI-based phishing detection and a SQL injection detector — both still in progress, not finished. Goal: my first Junior SOC Analyst role, preferably remote in Brazil — and, in the future, working abroad.
