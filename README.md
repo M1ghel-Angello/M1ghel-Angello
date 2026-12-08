@@ -25,6 +25,7 @@ Estudante de Sistemas de Informação (7º período) na Unifoa, em Volta Redonda
 - Suporte e QA em uma das principais empresas de engenharia clínica e hospitalar do Brasil.
 - Atendimento a usuários, triagem e documentação de chamados.
 - Melhorias no sistema e app da empresa.
+- Manutenção e otimização de computadores, notebooks e outros aparelhos IoT.
 
 ## 🎓 Certificações
 
