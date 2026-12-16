@@ -31,6 +31,10 @@ Estudante de Sistemas de Informação (7º período) na Unifoa, em Volta Redonda
 
 - ✅ Google Cybersecurity Professional Certificate — 2 de 9 micro-certificados
 - 🔄 Próximos passos: IBM SkillsBuild Cybersecurity Fundamentals e Fortinet NSE 1
+
+- 🏅 **BACKCHANNEL Conference 2026** — OWASP Rosario, participante ([verificar credencial](https://www.backchannelconf.com/pt/cert/verify/32a2de50-9feb-4469-b1c7-1a080a69be93/))
+
+  <a href="https://www.backchannelconf.com/pt/cert/verify/32a2de50-9feb-4469-b1c7-1a080a69be93/"><img src="https://www.backchannelconf.com/badges/certificates/32a2de50-9feb-4469-b1c7-1a080a69be93.png" alt="Certificado BACKCHANNEL 2026" width="320"></a>
 - 🎯 Depois: CompTIA Security+ e BTL1
 
 ## 🧰 Ferramentas
