@@ -34,8 +34,8 @@ Estudante de Sistemas de Informação (7º período) na Unifoa, em Volta Redonda
 
 - 🏅 **BACKCHANNEL Conference 2026** — OWASP Rosario, participante ([verificar credencial](https://www.backchannelconf.com/pt/cert/verify/32a2de50-9feb-4469-b1c7-1a080a69be93/))
 
-  <a href="https://www.backchannelconf.com/pt/cert/verify/32a2de50-9feb-4469-b1c7-1a080a69be93/"><img src="https://www.backchannelconf.com/badges/certificates/32a2de50-9feb-4469-b1c7-1a080a69be93.png" alt="Certificado BACKCHANNEL 2026" width="320"></a>
-  <a href="https://www.backchannelconf.com/pt/cert/verify/32a2de50-9feb-4469-b1c7-1a080a69be93/"><img src="https://www.backchannelconf.com/badges/baked/32a2de50-9feb-4469-b1c7-1a080a69be93.png" alt="Badge BACKCHANNEL 2026 - OWASP Rosario" width="160"></a>
+  <a href="https://www.backchannelconf.com/pt/cert/verify/32a2de50-9feb-4469-b1c7-1a080a69be93/"><img src="https://www.backchannelconf.com/badges/certificates/32a2de50-9feb-4469-b1c7-1a080a69be93.png" alt="Certificado BACKCHANNEL 2026" height="220"></a>
+  <a href="https://www.backchannelconf.com/pt/cert/verify/32a2de50-9feb-4469-b1c7-1a080a69be93/"><img src="https://www.backchannelconf.com/badges/baked/32a2de50-9feb-4469-b1c7-1a080a69be93.png" alt="Badge BACKCHANNEL 2026 - OWASP Rosario" height="220"></a>
 - 🎯 Depois: CompTIA Security+ e BTL1
 
 ## 🧰 Ferramentas
